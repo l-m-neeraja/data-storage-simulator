@@ -1,0 +1,62 @@
+# Data Storage Optimization Simulation Configuration
+# Modify this file to define experiments without changing code
+
+datasets:
+  - name: nyc_taxi
+    source_path: data/raw/nyc_taxi
+    target_base_path: data/processed/nyc_taxi
+    source_format: csv
+  - name: reddit_comments
+    source_path: data/raw/reddit_comments
+    target_base_path: data/processed/reddit_comments
+    source_format: json
+
+experiments:
+  - format: csv
+    compression: none
+    partition_strategy: unpartitioned
+    target_file_size_mb: 0
+  - format: parquet
+    compression: snappy
+    partition_strategy: unpartitioned
+    target_file_size_mb: 128
+  - format: parquet
+    compression: snappy
+    partition_strategy: year_month
+    target_file_size_mb: 128
+  - format: parquet
+    compression: snappy
+    partition_strategy: ratecode_id
+    target_file_size_mb: 128
+  - format: parquet
+    compression: gzip
+    partition_strategy: unpartitioned
+    target_file_size_mb: 128
+  - format: parquet
+    compression: zstd
+    partition_strategy: unpartitioned
+    target_file_size_mb: 128
+  - format: parquet
+    compression: zstd
+    partition_strategy: year_month
+    target_file_size_mb: 256
+  - format: orc
+    compression: snappy
+    partition_strategy: unpartitioned
+    target_file_size_mb: 128
+  - format: orc
+    compression: gzip
+    partition_strategy: unpartitioned
+    target_file_size_mb: 128
+  - format: orc
+    compression: zstd
+    partition_strategy: unpartitioned
+    target_file_size_mb: 128
+
+benchmark:
+  query_warmup_runs: 1
+  query_measured_runs: 5
+
+cost_model:
+  storage_per_gb_month: 0.023
+  compute_per_tb_scanned: 5.00

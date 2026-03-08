@@ -1,0 +1,172 @@
+[
+  {
+    "dataset": "nyc_taxi",
+    "format": "csv",
+    "compression": "none",
+    "partition_strategy": "unpartitioned",
+    "target_file_size_mb": 0,
+    "storage_bytes": 58068561,
+    "storage_gb": 0.054080561734735966,
+    "write_time_sec": 0.09617369994521141,
+    "query_times": {
+      "q1_full_scan": 0.0006629600189626217,
+      "q2_filter_non_partitioned": 0.0019133400171995163,
+      "q3_filter_partitioned": 0.003550320025533438,
+      "q4_groupby_high_cardinality": 0.003705479996278882,
+      "q5_groupby_low_cardinality": 0.002982839988544583
+    }
+  },
+  {
+    "dataset": "nyc_taxi",
+    "format": "parquet",
+    "compression": "snappy",
+    "partition_strategy": "unpartitioned",
+    "target_file_size_mb": 128,
+    "storage_bytes": 18123301,
+    "storage_gb": 0.016878639347851276,
+    "write_time_sec": 0.05298829986713827,
+    "query_times": {
+      "q1_full_scan": 0.0008572000078856945,
+      "q2_filter_non_partitioned": 0.0013568400405347346,
+      "q3_filter_partitioned": 0.0027748800348490477,
+      "q4_groupby_high_cardinality": 0.0023349199909716845,
+      "q5_groupby_low_cardinality": 0.0024763199966400863
+    }
+  },
+  {
+    "dataset": "nyc_taxi",
+    "format": "parquet",
+    "compression": "snappy",
+    "partition_strategy": "year_month",
+    "target_file_size_mb": 128,
+    "storage_bytes": 15723309,
+    "storage_gb": 0.014643472619354725,
+    "write_time_sec": 0.08026909991167486,
+    "query_times": {
+      "q1_full_scan": 0.0009082799777388572,
+      "q2_filter_non_partitioned": 0.0015056399162858725,
+      "q3_filter_partitioned": 0.0018384399823844432,
+      "q4_groupby_high_cardinality": 0.0028643600177019834,
+      "q5_groupby_low_cardinality": 0.002630919963121414
+    }
+  },
+  {
+    "dataset": "nyc_taxi",
+    "format": "parquet",
+    "compression": "snappy",
+    "partition_strategy": "ratecode_id",
+    "target_file_size_mb": 128,
+    "storage_bytes": 18253096,
+    "storage_gb": 0.016999520361423492,
+    "write_time_sec": 0.07195660006254911,
+    "query_times": {
+      "q1_full_scan": 0.0009345199447125197,
+      "q2_filter_non_partitioned": 0.0014316400047391653,
+      "q3_filter_partitioned": 0.0010123999789357185,
+      "q4_groupby_high_cardinality": 0.002657700004056096,
+      "q5_groupby_low_cardinality": 0.0032704999670386315
+    }
+  },
+  {
+    "dataset": "nyc_taxi",
+    "format": "parquet",
+    "compression": "gzip",
+    "partition_strategy": "unpartitioned",
+    "target_file_size_mb": 128,
+    "storage_bytes": 12069813,
+    "storage_gb": 0.011240889318287373,
+    "write_time_sec": 0.21111600007861853,
+    "query_times": {
+      "q1_full_scan": 0.0008508000057190657,
+      "q2_filter_non_partitioned": 0.0013175600208342076,
+      "q3_filter_partitioned": 0.003312500100582838,
+      "q4_groupby_high_cardinality": 0.0027242200449109077,
+      "q5_groupby_low_cardinality": 0.0026822800282388926
+    }
+  },
+  {
+    "dataset": "nyc_taxi",
+    "format": "parquet",
+    "compression": "zstd",
+    "partition_strategy": "unpartitioned",
+    "target_file_size_mb": 128,
+    "storage_bytes": 11632134,
+    "storage_gb": 0.010833268985152245,
+    "write_time_sec": 0.08089169999584556,
+    "query_times": {
+      "q1_full_scan": 0.000803619995713234,
+      "q2_filter_non_partitioned": 0.001353619946166873,
+      "q3_filter_partitioned": 0.003310159966349602,
+      "q4_groupby_high_cardinality": 0.0033655999694019558,
+      "q5_groupby_low_cardinality": 0.002744719944894314
+    }
+  },
+  {
+    "dataset": "nyc_taxi",
+    "format": "parquet",
+    "compression": "zstd",
+    "partition_strategy": "year_month",
+    "target_file_size_mb": 256,
+    "storage_bytes": 10552185,
+    "storage_gb": 0.009827488102018833,
+    "write_time_sec": 0.14863399998284876,
+    "query_times": {
+      "q1_full_scan": 0.0009065199177712202,
+      "q2_filter_non_partitioned": 0.0012768399436026811,
+      "q3_filter_partitioned": 0.0011146200355142354,
+      "q4_groupby_high_cardinality": 0.0025371599942445753,
+      "q5_groupby_low_cardinality": 0.002730540046468377
+    }
+  },
+  {
+    "dataset": "nyc_taxi",
+    "format": "orc",
+    "compression": "snappy",
+    "partition_strategy": "unpartitioned",
+    "target_file_size_mb": 128,
+    "storage_bytes": 16006581,
+    "storage_gb": 0.0149072902277112,
+    "write_time_sec": 0.3509264001622796,
+    "query_times": {
+      "q1_full_scan": 0.002311699977144599,
+      "q2_filter_non_partitioned": 0.0030299600213766096,
+      "q3_filter_partitioned": 0.004199100006371736,
+      "q4_groupby_high_cardinality": 0.008023080043494701,
+      "q5_groupby_low_cardinality": 0.00669072000309825
+    }
+  },
+  {
+    "dataset": "nyc_taxi",
+    "format": "orc",
+    "compression": "gzip",
+    "partition_strategy": "unpartitioned",
+    "target_file_size_mb": 128,
+    "storage_bytes": 10775601,
+    "storage_gb": 0.010035560466349125,
+    "write_time_sec": 0.8421100999694318,
+    "query_times": {
+      "q1_full_scan": 0.0018918399233371018,
+      "q2_filter_non_partitioned": 0.003769439971074462,
+      "q3_filter_partitioned": 0.0043810801114887,
+      "q4_groupby_high_cardinality": 0.008797780051827431,
+      "q5_groupby_low_cardinality": 0.006385220028460026
+    }
+  },
+  {
+    "dataset": "nyc_taxi",
+    "format": "orc",
+    "compression": "zstd",
+    "partition_strategy": "unpartitioned",
+    "target_file_size_mb": 128,
+    "storage_bytes": 10712805,
+    "storage_gb": 0.009977077133953571,
+    "write_time_sec": 0.3419499001465738,
+    "query_times": {
+      "q1_full_scan": 0.0020163599401712418,
+      "q2_filter_non_partitioned": 0.0035439600236713887,
+      "q3_filter_partitioned": 0.004490319965407252,
+      "q4_groupby_high_cardinality": 0.008449299912899732,
+      "q5_groupby_low_cardinality": 0.0061224399600178
+    }
+  }
+]

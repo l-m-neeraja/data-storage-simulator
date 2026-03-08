@@ -1,0 +1,12 @@
+# Submission configuration for automated evaluation
+# Commands run from project root (data-storage-simulator/)
+
+setup:
+  - pip install -r requirements.txt
+
+run_benchmark:
+  - python scripts/download_data.py --sample
+  - python -m src.main --fresh
+
+generate_report:
+  - python scripts/generate_report.py
